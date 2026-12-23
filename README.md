@@ -1,10 +1,12 @@
 # 🛒 Shop Order Helper
 
+**[▶ Open the live app](https://shop-order-apper-yywtfnned9pjghr8bqbr89.streamlit.app/)** (free to use, no sign-in. If it is asleep, wake it up and wait a moment.)
+
 A small shop must decide every day how much stock to buy. Too little means lost customers. Too much means leftover goods and blocked money.
 
 This project predicts tomorrow's demand as a **range**, then recommends the **order quantity that is expected to cost the least**, using the owner's own costs.
 
-![Shop Order Helper app](docs/app.png)
+[![Shop Order Helper app](docs/app.png)](https://shop-order-apper-yywtfnned9pjghr8bqbr89.streamlit.app/)
 
 ## Results
 
